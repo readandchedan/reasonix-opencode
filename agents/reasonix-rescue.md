@@ -1,5 +1,5 @@
 ---
-description: Delegate a coarse, self-contained, verifiable task to DeepSeek/reasonix and return only the result digest. Use when work is decomposable, cheaply verifiable (test/typecheck/grep), and tonnage-heavy.
+description: Delegate implementation/coding tasks to DeepSeek/reasonix and return only a result digest. Invoke when the primary agent judges that a task is cheaper to execute on DeepSeek — especially mechanical, high-volume, or verifiable-after-the-fact work.
 mode: subagent
 permission:
   edit: deny
