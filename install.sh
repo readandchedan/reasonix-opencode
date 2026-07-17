@@ -27,7 +27,7 @@ printf 'Installing reasonix-opencode into %s and %s\n\n' "$OC_HOME" "$BIN_DIR"
 link "$AGENTS_SRC/reasonix-rescue.md" "$AGENTS_DST/reasonix-rescue.md"
 
 # Commands
-for f in delegate investigate init; do
+for f in delegate delegate-plan investigate init; do
   link "$COMMANDS_SRC/$f.md" "$COMMANDS_DST/$f.md"
 done
 
@@ -46,5 +46,5 @@ printf 'Restart opencode for the new agent/commands to be discovered.\n'
 # Preflight: reasonix itself
 if ! command -v reasonix >/dev/null 2>&1; then
   printf '\nNote: reasonix CLI not found. Install from github.com/esengine/deepseek-reasonix\n' >&2
-  printf 'and run `reasonix setup` before delegating.\n' >&2
+  printf "and run 'reasonix setup' before delegating.\n" >&2
 fi
